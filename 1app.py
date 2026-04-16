@@ -64,4 +64,4 @@ if st.button("Generate Summary"):
                 st.error(f"An unexpected error occurred: {e}")
 
 st.markdown("---")
-st.caption("Model used: facebook/bart-large-cnn")
+st.caption("Credits: Group 6")
