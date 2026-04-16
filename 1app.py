@@ -32,7 +32,7 @@ st.set_page_config(
     page_icon="icon.png"
 )
 
-st.title("AI Smart Text Summarizer 🧠")
+st.title("Text Summarizer 🧠")
 st.write("This app converts long text into concise summaries using a Hugging Face transformer model.")
 
 with st.expander("Model Information"):
